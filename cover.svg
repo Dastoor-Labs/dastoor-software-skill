@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Dastoor Software Skill</title>
+  <desc id="description">An engineering playbook from Dastoor Labs. A single line connects research, build, verification, and delivery.</desc>
+  <rect width="1200" height="340" rx="20" fill="#171c19"/>
+  <path d="M56 77H1144M56 258H1144" stroke="#424c45"/>
+  <path d="M56 77H160" stroke="#bceaa3" stroke-width="2"/>
+  <g fill="#bceaa3" font-family="Consolas,monospace" font-size="17" letter-spacing="3">
+    <text x="56" y="58">DASTOOR LABS</text>
+  </g>
+  <text x="53" y="168" fill="#f3f6eb" font-size="65" font-weight="700" font-family="Arial,sans-serif">Software Skill</text>
+  <text x="56" y="215" fill="#c1ccbf" font-size="25" font-family="Arial,sans-serif">An engineering playbook for coding agents</text>
+  <path d="M835 118v106" stroke="#697c6a" stroke-width="2"/>
+  <g fill="#bceaa3">
+    <circle cx="835" cy="118" r="5"/><circle cx="835" cy="153" r="5"/><circle cx="835" cy="188" r="5"/><circle cx="835" cy="223" r="5"/>
+  </g>
+  <g fill="#e1eadc" font-family="Consolas,monospace" font-size="18">
+    <text x="855" y="124">Research</text><text x="855" y="159">Build</text><text x="855" y="194">Verify</text><text x="855" y="229">Deliver</text>
+  </g>
+  <text x="56" y="303" fill="#c1ccbf" font-family="Consolas,monospace" font-size="17">SKILL.md</text>
+  <text x="1144" y="303" text-anchor="end" fill="#c1ccbf" font-family="Consolas,monospace" font-size="17">21 SECTIONS</text>
+</svg>
